@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:29:46.064677+00:00",
+  "generated_at": "2026-12-08T14:28:28.581251+00:00",
   "timezone": "Europe/Moscow",
   "public_repositories": 15,
   "commits_365d": 136,
@@ -26,7 +26,7 @@
   "technology_count": 12,
   "data_ml_ai_share_pct": 67,
   "technology_diversity_index": 59,
-  "velocity_90d_pct": -48,
+  "velocity_90d_pct": -56,
   "most_active_time_msk": "12:00–15:00",
   "main_direction": "Machine Learning"
 }
