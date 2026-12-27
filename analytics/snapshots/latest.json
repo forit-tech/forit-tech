@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T10:03:44.731835+00:00",
+  "generated_at": "2026-12-27T10:18:55.101845+00:00",
   "timezone": "Europe/Moscow",
-  "public_repositories": 15,
+  "public_repositories": 16,
   "commits_365d": 136,
   "categories": {
+    "Machine Learning": 7,
+    "Data Engineering": 4,
     "Backend / Product": 4,
-    "Другое": 1,
-    "Machine Learning": 6,
-    "Data Engineering": 4
+    "Другое": 1
   },
   "language_bytes": {
-    "Python": 4014183,
-    "TypeScript": 1487596,
-    "TeX": 117288,
-    "CSS": 310732,
-    "HTML": 228804,
-    "JavaScript": 893191,
-    "PowerShell": 26846,
-    "Shell": 2382,
+    "Python": 4118533,
+    "JavaScript": 910199,
+    "HTML": 233849,
+    "CSS": 315724,
+    "PLpgSQL": 16458,
     "Java": 162586,
-    "PLpgSQL": 12401,
     "Jupyter Notebook": 323436,
-    "Makefile": 2070
+    "TypeScript": 1487596,
+    "Makefile": 2070,
+    "Shell": 2382,
+    "PowerShell": 26846,
+    "TeX": 117288
   },
   "technology_count": 12,
-  "data_ml_ai_share_pct": 67,
+  "data_ml_ai_share_pct": 69,
   "technology_diversity_index": 59,
-  "velocity_90d_pct": -91,
+  "velocity_90d_pct": -99,
   "most_active_time_msk": "12:00–15:00",
   "main_direction": "Machine Learning"
 }
