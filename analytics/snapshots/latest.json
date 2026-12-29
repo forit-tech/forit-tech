@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:33:23.042779+00:00",
+  "generated_at": "2026-12-29T11:00:02.399579+00:00",
   "timezone": "Europe/Moscow",
   "public_repositories": 16,
   "commits_365d": 136,
@@ -10,7 +10,7 @@
     "Другое": 1
   },
   "language_bytes": {
-    "Python": 4118533,
+    "Python": 4143380,
     "JavaScript": 910199,
     "HTML": 233849,
     "CSS": 315724,

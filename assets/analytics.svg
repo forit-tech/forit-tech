@@ -36,12 +36,12 @@
 <text x="328" y="585" class="value">6%</text>
 <text x="520" y="342" class="label">Python</text>
 <rect x="520" y="352" width="250" height="8" rx="4" class="track"/>
-<rect x="520" y="352" width="132.5" height="8" rx="4" class="bar"/>
-<text x="782" y="360" class="value">53.4%</text>
+<rect x="520" y="352" width="135.0" height="8" rx="4" class="bar"/>
+<text x="782" y="360" class="value">53.5%</text>
 <text x="520" y="387" class="label">TypeScript</text>
 <rect x="520" y="397" width="250" height="8" rx="4" class="track"/>
 <rect x="520" y="397" width="47.5" height="8" rx="4" class="bar"/>
-<text x="782" y="405" class="value">19.3%</text>
+<text x="782" y="405" class="value">19.2%</text>
 <text x="520" y="432" class="label">JavaScript</text>
 <rect x="520" y="442" width="250" height="8" rx="4" class="track"/>
 <rect x="520" y="442" width="30.0" height="8" rx="4" class="bar"/>
@@ -53,7 +53,7 @@
 <text x="520" y="522" class="label">Другое</text>
 <rect x="520" y="532" width="250" height="8" rx="4" class="track"/>
 <rect x="520" y="532" width="27.5" height="8" rx="4" class="bar"/>
-<text x="782" y="540" class="value">11.4%</text>
+<text x="782" y="540" class="value">11.3%</text>
 <line x1="56" y1="626" x2="844" y2="626" class="line"/>
 <text x="56" y="660" class="section">РИТМ РАБОТЫ</text>
 <text x="570" y="659" text-anchor="middle" class="heatAxis">00</text>
@@ -132,5 +132,5 @@
 <text x="56" y="754" class="summaryKey">Доля Data / ML / AI</text><text x="220" y="754" class="summaryValue">69%</text>
 <text x="56" y="786" class="summaryKey">Индекс разнообразия</text><text x="220" y="786" class="summaryValue">59 / 100</text>
 <line x1="56" y1="842" x2="844" y2="842" class="line"/>
-<text x="56" y="872" class="sub">Автоматически по публичным репозиториям · обновлено 28.12.2026 11:33 UTC</text>
+<text x="56" y="872" class="sub">Автоматически по публичным репозиториям · обновлено 29.12.2026 11:00 UTC</text>
 </svg>
